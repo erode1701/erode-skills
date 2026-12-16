@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# macOS / Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local test artifacts
+.tmp/
+*.log

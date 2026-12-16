@@ -1,0 +1,21 @@
+{
+  "name": "erode-skills",
+  "owner": {
+    "name": "Clay (erode1701)",
+    "url": "https://github.com/erode1701"
+  },
+  "metadata": {
+    "description": "erode1701 的个人开源 AI Skill 合集，遵循 Agent Skills 开放标准，适配 Claude Code、Codex、DeepSeek Harness、Antigravity 等通用 Agent。"
+  },
+  "plugins": [
+    {
+      "name": "erode-skills",
+      "description": "erode1701 个人开源 AI Skill 集合（当前包含：/mentor 私人导师团）",
+      "version": "1.0.0",
+      "source": "./",
+      "skills": [
+        "./mentor"
+      ]
+    }
+  ]
+}
