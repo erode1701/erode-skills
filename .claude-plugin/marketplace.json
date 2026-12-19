@@ -10,11 +10,12 @@
   "plugins": [
     {
       "name": "erode-skills",
-      "description": "erode1701 个人开源 AI Skill 集合（当前包含：/mentor 私人导师团）",
-      "version": "1.0.0",
+      "description": "erode1701 个人开源 AI Skill 集合（当前包含：/mentor 私人导师团、/whylog 极简工程决策日志）",
+      "version": "1.1.0",
       "source": "./",
       "skills": [
-        "./mentor"
+        "./mentor",
+        "./whylog"
       ]
     }
   ]
